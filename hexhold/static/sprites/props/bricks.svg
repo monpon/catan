@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -21.5 42 29">
+  <!-- Hexhold sprite "bricks". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <polygon points="-17.0,-7.0 -8.0,-2.5 -8.0,4.5 -17.0,0.0" fill="#b04a2c"/>
+  <polygon points="-8.0,-2.5 1.0,-7.0 1.0,0.0 -8.0,4.5" fill="#8e3a22"/>
+  <polygon points="-17.0,-7.0 -8.0,-11.5 1.0,-7.0 -8.0,-2.5" fill="#d1603e"/>
+  <polygon points="1.0,-7.0 10.0,-2.5 10.0,4.5 1.0,0.0" fill="#b04a2c"/>
+  <polygon points="10.0,-2.5 19.0,-7.0 19.0,0.0 10.0,4.5" fill="#8e3a22"/>
+  <polygon points="1.0,-7.0 10.0,-11.5 19.0,-7.0 10.0,-2.5" fill="#d1603e"/>
+  <polygon points="-8.0,-14.0 1.0,-9.5 1.0,-2.5 -8.0,-7.0" fill="#b04a2c"/>
+  <polygon points="1.0,-9.5 10.0,-14.0 10.0,-7.0 1.0,-2.5" fill="#8e3a22"/>
+  <polygon points="-8.0,-14.0 1.0,-18.5 10.0,-14.0 1.0,-9.5" fill="#d1603e"/>
+</svg>

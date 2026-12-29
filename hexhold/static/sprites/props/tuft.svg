@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11 -18 23 21">
+  <!-- Hexhold sprite "tuft". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <polygon points="-8.0,0.0 -3.0,-12.0 0.0,0.0" fill="#7cc24f"/>
+  <polygon points="0.0,0.0 4.0,-15.0 9.0,0.0" fill="#5ea33c"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14.6 -13.6 32.2 24.2">
+  <!-- Hexhold sprite "flowers-white". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <circle cx="-9" cy="0" r="2.6" fill="#ffffff"/>
+  <circle cx="0" cy="-5" r="2.6" fill="#ffffff"/>
+  <circle cx="8" cy="1" r="2.6" fill="#ffffff"/>
+  <circle cx="-3" cy="5" r="2.6" fill="#ffffff"/>
+  <circle cx="5" cy="-8" r="2.6" fill="#ffffff"/>
+  <circle cx="12" cy="-4" r="2.6" fill="#ffffff"/>
+</svg>

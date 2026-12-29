@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-35 -37.4 70 59.6">
+  <!-- Hexhold sprite "stone-city". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="7" rx="32" ry="12.16" fill="rgba(0,0,0,.16)"/>
+  <polygon points="17.4,-2.0 6.0,3.7 6.0,15.7 17.4,10.0" fill="#384562"/>
+  <polygon points="6.0,3.7 -10.0,3.7 -10.0,15.7 6.0,15.7" fill="#495a81"/>
+  <polygon points="-10.0,3.7 -21.4,-2.0 -21.4,10.0 -10.0,15.7" fill="#586a94"/>
+  <polygon points="17.4,-2.0 6.0,3.7 -10.0,3.7 -21.4,-2.0 -21.4,-10.0 -10.0,-15.7 6.0,-15.7 17.4,-10.0" fill="#697a9f"/>
+  <polygon points="14.9,-6.0 17.4,-4.7 17.4,-0.7 14.9,-2.0" fill="#495a81"/>
+  <polygon points="17.4,-4.7 19.9,-6.0 19.9,-2.0 17.4,-0.7" fill="#394664"/>
+  <polygon points="14.9,-6.0 17.4,-7.2 19.9,-6.0 17.4,-4.7" fill="#6d7da1"/>
+  <polygon points="-12.5,-0.3 -10.0,1.0 -10.0,5.0 -12.5,3.7" fill="#495a81"/>
+  <polygon points="-10.0,1.0 -7.5,-0.3 -7.5,3.7 -10.0,5.0" fill="#394664"/>
+  <polygon points="-12.5,-0.3 -10.0,-1.5 -7.5,-0.3 -10.0,1.0" fill="#6d7da1"/>
+  <polygon points="9.6,-22.4 4.0,-20.8 4.0,-0.8 9.6,-2.4" fill="#3d4b6b"/>
+  <polygon points="4.0,-20.8 -1.6,-22.4 -1.6,-2.4 4.0,-0.8" fill="#546791"/>
+  <polygon points="9.6,-22.4 4.0,-20.8 -1.6,-22.4 -1.6,-25.6 4.0,-27.3 9.6,-25.6" fill="#697a9f"/>
+  <polygon points="4.0,-27.9 10.8,-25.9 4.0,-31.1" fill="#54617d"/>
+  <polygon points="-2.8,-25.9 4.0,-27.9 4.0,-31.1" fill="#54617d"/>
+  <polygon points="10.8,-25.9 10.8,-22.1 4.0,-31.1" fill="#54617d"/>
+  <polygon points="-2.8,-22.0 -2.8,-25.9 4.0,-31.1" fill="#4b5875"/>
+  <polygon points="10.8,-22.1 4.0,-20.1 4.0,-31.1" fill="#2e3850"/>
+  <polygon points="4.0,-20.1 -2.8,-22.0 4.0,-31.1" fill="#414f6e"/>
+  <polygon points="-0.5,-25.9 -7.7,-34.4 -5.8,-29.9 1.4,-27.6" fill="#e6dfcf"/>
+  <polygon points="8.6,-25.9 15.7,-34.4 13.8,-29.9 6.6,-27.6" fill="#c4beb0"/>
+  <rect x="1.73" y="-15" width="1.95" height="2.93" fill="#2e3550"/>
+</svg>

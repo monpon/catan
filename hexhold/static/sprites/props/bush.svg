@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17 -18 34 26.3">
+  <!-- Hexhold sprite "bush". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="14" ry="5.32" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-14.0,0.0 -10.0,-10.0 0.0,-15.0 2.0,2.0" fill="#7cc24f"/>
+  <polygon points="2.0,2.0 0.0,-15.0 10.0,-10.0 14.0,0.0" fill="#5ea33c"/>
+</svg>

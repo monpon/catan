@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6.5 -70.5 37.5 73.5">
+  <!-- Hexhold sprite "banner". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. flag = the player's main colour. -->
+  <polygon points="-1.5,0.0 1.5,0.0 1.5,-62.0 -1.5,-62.0" fill="#5b4a3a"/>
+  <polygon points="1.5,-62.0 28.0,-55.0 1.5,-46.0" style="fill: var(--main, #888888);"/>
+  <circle cx="0" cy="-64" r="3.5" fill="#ffd95a"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26 -33.8 52 52.5">
+  <!-- Hexhold sprite "tide-settlement". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="7" rx="23" ry="8.74" fill="rgba(0,0,0,.16)"/>
+  <line x1="-9.75" y1="3" x2="-9.75" y2="-4.8" stroke="#7b5536" stroke-width="2.5"/>
+  <line x1="9.75" y1="3" x2="9.75" y2="-4.8" stroke="#7b5536" stroke-width="2.5"/>
+  <line x1="0" y1="8.2" x2="0" y2="0.4" stroke="#7b5536" stroke-width="2.5"/>
+  <polygon points="-13.0,-15.2 0.0,-8.7 0.0,2.3 -13.0,-4.2" fill="#10a195"/>
+  <polygon points="0.0,-8.7 13.0,-15.2 13.0,-4.2 0.0,2.3" fill="#0d7d74"/>
+  <polygon points="-13.0,-15.2 0.0,-21.7 13.0,-15.2 0.0,-8.7" fill="#38bfb4"/>
+  <rect x="-7.15" y="-9.35" width="3.9" height="5.85" fill="#095a53"/>
+  <polygon points="-13.0,-15.2 0.0,-8.7 0.0,-30.8" fill="#f3da93"/>
+  <polygon points="0.0,-8.7 13.0,-15.2 0.0,-30.8" fill="#a59463"/>
+  <polygon points="-13.0,-15.2 0.0,-30.8 0.0,-21.7" fill="#f4dea0"/>
+</svg>

@@ -1,18 +1,47 @@
 """HTTP server: static pages, JSON actions, and Server-Sent Events state pushes."""
 import json
+import random
+import re
 import secrets
 import threading
+import time
+import traceback
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
+from .bots import LEVELS, NAMES, Bot, pending_bot_move
 from .engine import Game, IllegalAction
 
 STATIC = Path(__file__).parent / "static"
 LOOPBACK = {"127.0.0.1", "::1", "::ffff:127.0.0.1"}
-HOST_ONLY = {"/api/start", "/api/reset", "/api/settings", "/api/reshuffle"}
+HOST_ONLY = {"/api/start", "/api/reset", "/api/settings", "/api/reshuffle", "/api/add_bot", "/api/remove_bot", "/api/bot_level"}
+BOT_DELAY = {"slow": 2.2, "normal": 1.2, "fast": 0.45}  # seconds a bot "thinks" before each move
 MIME = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8",
         ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml"}
+
+
+SPRITES = STATIC / "sprites"
+
+
+def sprite_sheet():
+    """All sprite files in one hidden SVG: each becomes <g id="spr-NAME" data-vb="viewBox">.
+    Built per request, so an edited sprite shows up on the next page load."""
+    parts, seen = [], set()
+    for f in sorted(SPRITES.rglob("*.svg")):
+        name = f.stem
+        if name in seen:
+            raise ValueError(f"two sprites named {name}")
+        seen.add(name)
+        text = f.read_text(encoding="utf-8")
+        m = re.search(r"<svg\b([^>]*)>(.*)</svg>", text, re.S)
+        if not m:
+            continue
+        vb = re.search(r'viewBox="([^"]+)"', m.group(1))
+        body = re.sub(r"<!--.*?-->", "", m.group(2), flags=re.S).strip()
+        parts.append(f'<g id="spr-{name}" data-vb="{vb.group(1) if vb else "-50 -50 100 100"}">{body}</g>')
+    return ('<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">'
+            "<defs>" + "".join(parts) + "</defs></svg>")
 
 
 class GameRoom:
@@ -23,7 +52,9 @@ class GameRoom:
         self.cond = threading.Condition()
         self.game = Game(seed=seed, debug=debug)
         self.tokens = {}  # token -> pid
+        self.bots = {}    # pid -> Bot
         self.version = 0
+        self._bot_thread = None
 
     def _changed(self):
         self.version += 1
@@ -36,6 +67,72 @@ class GameRoom:
             self.tokens[token] = pid
             self._changed()
             return token, pid
+
+    # ---------- computer players ----------
+    def add_bot(self, level="normal"):
+        if level not in LEVELS:
+            raise IllegalAction("Unknown difficulty")
+        with self.cond:
+            taken = {p["name"] for p in self.game.players}
+            name = next((n for n in NAMES if n not in taken), f"Bot {len(self.game.players) + 1}")
+            pid = self.game.add_player(name)
+            self.bots[pid] = Bot(level)
+            self._changed()
+            if self._bot_thread is None:
+                self._bot_thread = threading.Thread(target=self._bot_loop, daemon=True)
+                self._bot_thread.start()
+            return pid
+
+    def remove_bot(self, pid):
+        with self.cond:
+            if pid not in self.bots:
+                raise IllegalAction("Only bots can be removed")
+            self.game.remove_player(pid)
+            shift = lambda p: p - 1 if p > pid else p
+            self.bots = {shift(p): b for p, b in self.bots.items() if p != pid}
+            self.tokens = {t: shift(p) for t, p in self.tokens.items() if p != pid}
+            self._changed()
+
+    def set_bot_level(self, pid, level):
+        with self.cond:
+            if pid not in self.bots or level not in LEVELS:
+                raise IllegalAction("Unknown bot or difficulty")
+            self.bots[pid].level = level
+            self._changed()
+
+    def _bot_loop(self):
+        """One background thread plays for every bot: find a move, think a moment, play it."""
+        while True:
+            with self.cond:
+                self.cond.wait(timeout=0.4)
+                try:
+                    move = pending_bot_move(self.game, self.bots, time.monotonic()) if self.bots else None
+                except Exception:
+                    traceback.print_exc()
+                    move = None
+                if move is None:
+                    continue
+                version, game = self.version, self.game
+                delay = BOT_DELAY.get(game.settings.get("bot_speed"), 1.2)
+            time.sleep(delay * random.uniform(0.7, 1.3))
+            with self.cond:
+                if self.version != version or self.game is not game:
+                    continue  # someone else moved meanwhile: think again
+                pid, action = move
+                bot = self.bots.get(pid)
+                if bot is None:
+                    continue
+                try:
+                    game.apply(pid, action)
+                except IllegalAction:
+                    bot.rejected(action)
+                    continue
+                except Exception:
+                    traceback.print_exc()
+                    bot.rejected(action)
+                    continue
+                bot.done(action, time.monotonic())
+                self._changed()
 
     def start(self):
         with self.cond:
@@ -73,6 +170,10 @@ class GameRoom:
         pid = self.tokens.get(token) if token else None
         state = self.game.view(pid)
         state["join_url"] = self.join_url
+        for p in state["players"]:
+            if p["id"] in self.bots:
+                p["bot"] = self.bots[p["id"]].level
+        state["bot_levels"] = list(LEVELS)
         state["version"] = self.version
         return state
 
@@ -109,6 +210,14 @@ def make_handler(room):
                 self._file("board.html")
             elif url.path == "/play":
                 self._file("play.html")
+            elif url.path == "/sprites.svg":
+                body = sprite_sheet().encode()
+                self.send_response(200)
+                self.send_header("Content-Type", "image/svg+xml")
+                self.send_header("Content-Length", str(len(body)))
+                self.send_header("Cache-Control", "no-cache")
+                self.end_headers()
+                self.wfile.write(body)
             elif url.path.startswith("/static/"):
                 self._file(url.path[len("/static/"):])
             elif url.path == "/api/events":
@@ -139,6 +248,12 @@ def make_handler(room):
                     room.configure(data)
                 elif path == "/api/reshuffle":
                     room.reshuffle()
+                elif path == "/api/add_bot":
+                    room.add_bot(data.get("level", "normal"))
+                elif path == "/api/remove_bot":
+                    room.remove_bot(data.get("id"))
+                elif path == "/api/bot_level":
+                    room.set_bot_level(data.get("id"), data.get("level"))
                 elif path == "/api/action":
                     room.act(data.get("token"), data.get("action"))
                 else:

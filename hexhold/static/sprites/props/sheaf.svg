@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -33 20 38">
+  <!-- Hexhold sprite "sheaf". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <polygon points="-7.0,0.0 0.0,-30.0 0.0,2.0" fill="#f7d867"/>
+  <polygon points="0.0,2.0 0.0,-30.0 7.0,0.0" fill="#d9ac2f"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-29 -33 58 45.9">
+  <!-- Hexhold sprite "haystack". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="26" ry="9.88" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-24.0,0.0 0.0,-30.0 0.0,5.0" fill="#f8e08a"/>
+  <polygon points="0.0,5.0 0.0,-30.0 24.0,0.0" fill="#dcb64a"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-45 -97 90 121">
+  <!-- Hexhold sprite "lair". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. the crews-needed number is drawn by the game. -->
+  <ellipse cx="0" cy="5" rx="42" ry="16" fill="rgba(10,60,90,.25)"/>
+  <polygon points="-40.0,0.0 -15.0,-20.0 10.0,-16.0 40.0,0.0 0.0,8.0" fill="#7d7a74"/>
+  <polygon points="10.0,-16.0 40.0,0.0 0.0,8.0" fill="#5f5c57"/>
+  <polygon points="-16.0,-46.0 0.0,-38.0 0.0,-4.0 -16.0,-12.0" fill="#7b4a29"/>
+  <polygon points="0.0,-38.0 16.0,-46.0 16.0,-12.0 0.0,-4.0" fill="#5e3820"/>
+  <polygon points="-16.0,-46.0 0.0,-54.0 16.0,-46.0 0.0,-38.0" fill="#a0673c"/>
+  <polygon points="-13.0,-52.0 -7.0,-52.0 -7.0,-61.0 -13.0,-61.0" fill="#8f5f36"/>
+  <polygon points="-3.0,-52.0 3.0,-52.0 3.0,-61.0 -3.0,-61.0" fill="#8f5f36"/>
+  <polygon points="7.0,-52.0 13.0,-52.0 13.0,-61.0 7.0,-61.0" fill="#8f5f36"/>
+  <polygon points="-1.0,-54.0 1.0,-54.0 1.0,-94.0 -1.0,-94.0" fill="#3d2a1e"/>
+  <polygon points="1.0,-94.0 30.0,-87.0 1.0,-78.0" fill="#2b2730"/>
+</svg>

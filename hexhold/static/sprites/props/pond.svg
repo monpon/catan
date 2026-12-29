@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-35 -17 70 34">
+  <!-- Hexhold sprite "pond". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="32" ry="14" fill="#3fa9c9"/>
+  <ellipse cx="-5" cy="-2" rx="20" ry="7" fill="#7fd6ea"/>
+</svg>

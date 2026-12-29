@@ -97,4 +97,35 @@ summary { font-weight: 900; cursor: pointer; }
 .tribe:disabled { opacity: .4; filter: grayscale(.6); }
 .emblem { display: inline-flex; vertical-align: middle; margin-right: 6px; }
 .who { display: flex; align-items: center; }
-#lobby > .row:last-child { position: sticky; bottom: 0; padding-top: 6px; }
+#lobby > .row:last-child { position: sticky; bottom: 0; padding: 8px 0 4px; background: var(--panel); box-shadow: 0 -10px 10px -6px var(--panel); }
+.lobby-players { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.lobby-players .player-row { margin: 0; padding: 6px 8px; font-size: 14px; min-width: 0; }
+.lobby-players .player-row .who > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.seg { display: flex; gap: 4px; flex-shrink: 0; }
+.seg button { padding: 6px 9px; font-size: 13px; }
+.seg button.on { background: var(--accent); color: #fff; box-shadow: 0 4px 0 var(--accent-dark); }
+.setting.sub { padding-left: 14px; border-left: 4px solid var(--line); }
+.lvl { display: inline-block; padding: 0 6px; border-radius: 8px; background: var(--tc); color: #fff; font-weight: 900; font-size: 12px; text-shadow: 0 1px 0 rgba(0,0,0,.3); }
+.raid { margin-bottom: 10px; padding-bottom: 8px; border-bottom: 2px solid var(--line); }
+.raidtrack { display: flex; gap: 4px; margin: 6px 0; }
+.raidtrack .step { flex: 1; height: 26px; border-radius: 8px; background: #d9eef3; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+.raidtrack .step.past { background: #9fd2de; }
+.raidtrack .step.here { background: #ffd8a8; box-shadow: inset 0 0 0 2px #e98a2a; }
+.raidtrack .step.shore { background: #f2dc9b; }
+.dice { display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; }
+.hand { flex-wrap: wrap; }
+.hand .res { min-width: calc(20% - 6px); }
+#players.compact .player-row { padding: 4px 9px; margin-bottom: 4px; font-size: 15px; }
+#players.compact .stats { font-size: 12px; }
+#players.compact .badge { font-size: 11px; padding: 1px 5px; }
+
+
+.botctl { display: flex; gap: 2px; flex-shrink: 0; }
+.botctl button { padding: 3px 6px; font-size: 11px; min-width: 0; box-shadow: 0 2px 0 rgba(0,0,0,.15); }
+.botctl button.on { background: var(--accent); color: #fff; }
+.addbots { margin-top: 8px; gap: 6px; align-items: center; flex-wrap: wrap; }
+.addbots button { padding: 6px 10px; font-size: 13px; }
+.lobby-players .player-row .who { min-width: 0; flex: 1; overflow: hidden; }
+.lobby-players .player-row .stats { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lobby-players .botctl { margin-top: 3px; }
+.addbots button { white-space: nowrap; }

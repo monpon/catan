@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-35 -26.7 68 41.1">
+  <!-- Hexhold sprite "nuggets". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="30" ry="11.4" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-32.0,0.0 -20.0,-18.0 -8.0,-14.0 -12.0,5.0" fill="#ffd95a"/>
+  <polygon points="-12.0,5.0 -8.0,-14.0 8.0,-4.0 4.0,2.0" fill="#e0a91f"/>
+  <polygon points="-1.0,2.0 8.0,-11.5 17.0,-8.5 14.0,5.8" fill="#ffd95a"/>
+  <polygon points="14.0,5.8 17.0,-8.5 29.0,-1.0 26.0,3.5" fill="#e0a91f"/>
+  <polygon points="-11.0,-12.0 -3.2,-23.7 4.6,-21.1 2.0,-8.8" fill="#ffd95a"/>
+  <polygon points="2.0,-8.8 4.6,-21.1 15.0,-14.6 12.4,-10.7" fill="#e0a91f"/>
+</svg>

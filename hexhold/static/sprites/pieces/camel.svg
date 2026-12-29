@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-29 -63 72 75.9">
+  <!-- Hexhold sprite "camel". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="26" ry="9.88" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-16.5,0.0 -11.5,0.0 -11.5,-20.0 -16.5,-20.0" fill="#a87b3e"/>
+  <polygon points="11.5,0.0 16.5,0.0 16.5,-20.0 11.5,-20.0" fill="#a87b3e"/>
+  <polygon points="-22.0,-18.0 20.0,-18.0 20.0,-32.0 -22.0,-32.0" fill="#c99a57"/>
+  <polygon points="-12.0,-32.0 0.0,-48.0 10.0,-32.0" fill="#e2b878"/>
+  <polygon points="18.0,-30.0 26.0,-30.0 32.0,-52.0 26.0,-52.0" fill="#e2b878"/>
+  <polygon points="26.0,-50.0 40.0,-50.0 40.0,-58.0 26.0,-60.0" fill="#c99a57"/>
+  <polygon points="-10.0,-31.0 8.0,-31.0 8.0,-36.0 -10.0,-36.0" fill="#d63a2f"/>
+</svg>

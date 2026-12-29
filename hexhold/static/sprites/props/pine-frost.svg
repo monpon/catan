@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-31 -77 63 89.1">
+  <!-- Hexhold sprite "pine-frost". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="5" cy="0" rx="24" ry="9.12" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-5.0,0.0 5.0,0.0 5.0,-14.0 -5.0,-14.0" fill="#8a5a3b"/>
+  <polygon points="-28.0,-10.0 0.0,-5.5 0.0,-56.0" fill="#eef5f9"/>
+  <polygon points="0.0,-5.5 28.0,-10.0 0.0,-56.0" fill="#b9cad8"/>
+  <polygon points="-21.0,-34.0 0.0,-30.6 0.0,-74.0" fill="#eef5f9"/>
+  <polygon points="0.0,-30.6 21.0,-34.0 0.0,-74.0" fill="#b9cad8"/>
+</svg>

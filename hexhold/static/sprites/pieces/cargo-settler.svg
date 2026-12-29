@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9 -12 18 18">
+  <!-- Hexhold sprite "cargo-settler". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <polygon points="-6.0,-6.0 0.0,-3.0 0.0,3.0 -6.0,0.0" fill="#e2d6bd"/>
+  <polygon points="0.0,-3.0 6.0,-6.0 6.0,0.0 0.0,3.0" fill="#c9bb9e"/>
+  <polygon points="-6.0,-6.0 0.0,-9.0 6.0,-6.0 0.0,-3.0" fill="#fff8e6"/>
+</svg>

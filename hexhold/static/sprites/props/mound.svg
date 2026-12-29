@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-45 -33 90 52">
+  <!-- Hexhold sprite "mound". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="42" ry="15.96" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-42.0,0.0 -22.0,-24.0 0.0,-30.0 6.0,4.0" fill="#d47a4c"/>
+  <polygon points="6.0,4.0 0.0,-30.0 22.0,-22.0 42.0,0.0" fill="#a9552f"/>
+</svg>

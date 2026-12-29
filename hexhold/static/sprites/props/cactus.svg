@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -45 40 53.3">
+  <!-- Hexhold sprite "cactus". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="14" ry="5.32" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-6.0,0.0 0.0,2.4 0.0,-42.0 -6.0,-39.6" fill="#63b35c"/>
+  <polygon points="0.0,2.4 6.0,0.0 6.0,-39.6 0.0,-42.0" fill="#438a42"/>
+  <polygon points="-17.0,-16.0 -13.0,-14.4 -13.0,-32.0 -17.0,-30.4" fill="#63b35c"/>
+  <polygon points="-13.0,-14.4 -9.0,-16.0 -9.0,-30.4 -13.0,-32.0" fill="#438a42"/>
+  <polygon points="9.0,-22.0 13.0,-20.4 13.0,-36.0 9.0,-34.4" fill="#63b35c"/>
+  <polygon points="13.0,-20.4 17.0,-22.0 17.0,-34.4 13.0,-36.0" fill="#438a42"/>
+</svg>

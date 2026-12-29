@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -29.6 40 39.1">
+  <!-- Hexhold sprite "cart-gold". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="17" ry="6.46" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-14.0,-17.0 -7.0,-25.4 0.0,-17.0" fill="#ffd95a"/>
+  <polygon points="-3.0,-17.0 5.0,-26.6 13.0,-17.0" fill="#ffd95a"/>
+  <polygon points="-7.0,-17.0 -1.0,-24.2 5.0,-17.0" fill="#ffd95a"/>
+  <polygon points="-16.0,-18.0 16.0,-18.0 12.0,-5.0 -12.0,-5.0" fill="#7b6a5a"/>
+  <polygon points="-16.0,-18.0 16.0,-18.0 15.5,-15.0 -15.5,-15.0" fill="#9a8876"/>
+  <circle cx="-8" cy="-3" r="4.5" fill="#3d3a36"/>
+  <circle cx="8" cy="-3" r="4.5" fill="#3d3a36"/>
+</svg>

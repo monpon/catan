@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -19 24 25.4">
+  <!-- Hexhold sprite "tumbleweed". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="9" ry="3.42" fill="rgba(0,0,0,.16)"/>
+  <circle cx="0" cy="-8" r="8" fill="none" stroke="#b08b55" stroke-width="1.8"/>
+  <circle cx="1" cy="-8" r="4.5" fill="none" stroke="#c9a46a" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-27 -46 54 58.1">
+  <!-- Hexhold sprite "merchant". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. roof = the player's main colour. -->
+  <ellipse cx="0" cy="0" rx="24" ry="9.12" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-18.0,-12.0 0.0,-3.0 0.0,9.0 -18.0,0.0" fill="#e2d6bd"/>
+  <polygon points="0.0,-3.0 18.0,-12.0 18.0,0.0 0.0,9.0" fill="#c9bb9e"/>
+  <polygon points="-18.0,-12.0 0.0,-21.0 18.0,-12.0 0.0,-3.0" fill="#f3ead7"/>
+  <polygon points="-18.0,-12.0 0.0,-3.0 0.0,-43.0" style="fill: var(--main, #888888);"/>
+  <polygon points="0.0,-3.0 18.0,-12.0 0.0,-43.0" style="fill: color-mix(in srgb, var(--main, #888888), black 25%);"/>
+  <polygon points="-18.0,-12.0 0.0,-43.0 0.0,-21.0" style="fill: color-mix(in srgb, var(--main, #888888), white 12%);"/>
+</svg>

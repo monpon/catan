@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-45 -26 90 82">
+  <!-- Hexhold sprite "res-coin". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="36" rx="42" ry="17" fill="#a87d14"/>
+  <ellipse cx="0" cy="30" rx="42" ry="17" fill="#e5b932"/>
+  <ellipse cx="0" cy="18" rx="42" ry="17" fill="#a87d14"/>
+  <ellipse cx="0" cy="12" rx="42" ry="17" fill="#e5b932"/>
+  <ellipse cx="0" cy="0" rx="42" ry="17" fill="#a87d14"/>
+  <ellipse cx="0" cy="-6" rx="42" ry="17" fill="#ffd95a"/>
+</svg>

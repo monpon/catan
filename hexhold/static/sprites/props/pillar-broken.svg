@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-13 -32 26 38.8">
+  <!-- Hexhold sprite "pillar-broken". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="10" ry="3.8" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-7.0,-22.0 0.0,-18.5 0.0,3.5 -7.0,0.0" fill="#e1c993"/>
+  <polygon points="0.0,-18.5 7.0,-22.0 7.0,0.0 0.0,3.5" fill="#bfa36d"/>
+  <polygon points="-7.0,-22.0 0.0,-25.5 7.0,-22.0 0.0,-18.5" fill="#f6e6c2"/>
+  <polygon points="-10.0,-24.0 0.0,-19.0 0.0,-15.0 -10.0,-20.0" fill="#e1c993"/>
+  <polygon points="0.0,-19.0 10.0,-24.0 10.0,-20.0 0.0,-15.0" fill="#bfa36d"/>
+  <polygon points="-10.0,-24.0 0.0,-29.0 10.0,-24.0 0.0,-19.0" fill="#f6e6c2"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -44 42.2 55.5">
+  <!-- Hexhold sprite "bandit". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="2" rx="17" ry="6.46" fill="rgba(0,0,0,.16)"/>
+  <polygon points="18.3,-4.9 13.6,-3.0 13.8,2.9 19.2,0.7" fill="#8f7249"/>
+  <polygon points="13.6,-3.0 7.6,-3.7 7.0,2.1 13.8,2.9" fill="#c79f65"/>
+  <polygon points="7.6,-3.7 5.0,-6.5 4.0,-1.0 7.0,2.1" fill="#cca66f"/>
+  <polygon points="16.2,-10.4 13.0,-9.1 13.6,-3.0 18.3,-4.9" fill="#91764f"/>
+  <polygon points="13.0,-9.1 9.1,-9.6 7.6,-3.7 13.6,-3.0" fill="#caa56e"/>
+  <polygon points="9.1,-9.6 7.4,-11.4 5.0,-6.5 7.6,-3.7" fill="#cfab78"/>
+  <polygon points="16.2,-10.4 13.0,-9.1 9.1,-9.6 7.4,-11.4 9.1,-13.2 13.0,-13.7 16.2,-12.4" fill="#d2af7e"/>
+  <polygon points="9.5,-15.0 12.0,-13.8 12.0,-10.8 9.5,-12.0" fill="#7c5f36"/>
+  <polygon points="12.0,-13.8 14.5,-15.0 14.5,-12.0 12.0,-10.8" fill="#614a2a"/>
+  <polygon points="9.5,-15.0 12.0,-16.3 14.5,-15.0 12.0,-13.8" fill="#9d825b"/>
+  <polygon points="-7.2,-8.0 -4.0,-6.4 -4.0,1.6 -7.2,0.0" fill="#222432"/>
+  <polygon points="-4.0,-6.4 -0.8,-8.0 -0.8,0.0 -4.0,1.6" fill="#1b1c27"/>
+  <polygon points="-7.2,-8.0 -4.0,-9.6 -0.8,-8.0 -4.0,-6.4" fill="#494a58"/>
+  <polygon points="0.8,-7.0 4.0,-5.4 4.0,2.6 0.8,1.0" fill="#222432"/>
+  <polygon points="4.0,-5.4 7.2,-7.0 7.2,1.0 4.0,2.6" fill="#1b1c27"/>
+  <polygon points="0.8,-7.0 4.0,-8.6 7.2,-7.0 4.0,-5.4" fill="#494a58"/>
+  <polygon points="-9.0,-21.0 0.0,-16.5 0.0,-2.5 -9.0,-7.0" fill="#373a56"/>
+  <polygon points="0.0,-16.5 9.0,-21.0 9.0,-7.0 0.0,-2.5" fill="#2b2d43"/>
+  <polygon points="-9.0,-21.0 0.0,-25.5 9.0,-21.0 0.0,-16.5" fill="#5c5f79"/>
+  <polygon points="-9.0,-9.5 0.0,-5.0 0.0,-6.7 -9.0,-11.2" fill="#725338"/>
+  <polygon points="0.0,-5.0 9.0,-9.5 9.0,-11.2 0.0,-6.7" fill="#563b25"/>
+  <polygon points="-14.0,-19.0 -11.0,-17.5 -11.0,-7.5 -14.0,-9.0" fill="#373a56"/>
+  <polygon points="-11.0,-17.5 -8.0,-19.0 -8.0,-9.0 -11.0,-7.5" fill="#2b2d43"/>
+  <polygon points="-14.0,-19.0 -11.0,-20.5 -8.0,-19.0 -11.0,-17.5" fill="#5c5f79"/>
+  <polygon points="8.0,-19.0 11.0,-17.5 11.0,-7.5 8.0,-9.0" fill="#373a56"/>
+  <polygon points="11.0,-17.5 14.0,-19.0 14.0,-9.0 11.0,-7.5" fill="#2b2d43"/>
+  <polygon points="8.0,-19.0 11.0,-20.5 14.0,-19.0 11.0,-17.5" fill="#5c5f79"/>
+  <polygon points="-12.0,-9.0 -10.5,-9.0 -11.5,-20.0" fill="#dfe6ee"/>
+  <polygon points="-7.5,-32.0 0.0,-28.3 0.0,-18.3 -7.5,-22.0" fill="#d9b08c"/>
+  <polygon points="0.0,-28.3 7.5,-32.0 7.5,-22.0 0.0,-18.3" fill="#a9896d"/>
+  <polygon points="-7.5,-32.0 0.0,-35.8 7.5,-32.0 0.0,-28.3" fill="#f3cdab"/>
+  <polygon points="-7.5,-26.2 0.0,-22.4 0.0,-25.4 -7.5,-29.2" fill="#353540"/>
+  <polygon points="0.0,-22.4 7.5,-26.2 7.5,-29.2 0.0,-25.4" fill="#22222b"/>
+  <rect x="-5.33" y="-27.4" width="2.4" height="2.2" fill="#ffffff"/>
+  <rect x="-4.53" y="-27" width="1" height="1.4" fill="#111"/>
+  <rect x="2.17" y="-27.4" width="2.4" height="2.2" fill="#ffffff"/>
+  <rect x="2.98" y="-27" width="1" height="1.4" fill="#111"/>
+  <polygon points="-8.6,-32.0 0.0,-27.5 0.0,-41.0" fill="#3d4060"/>
+  <polygon points="0.0,-27.5 8.6,-32.0 0.0,-41.0" fill="#2b2d43"/>
+  <polygon points="-8.6,-32.0 0.0,-41.0 0.0,-36.5" fill="#545773"/>
+</svg>

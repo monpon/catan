@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-35 -49 70 68.2">
+  <!-- Hexhold sprite "hut-cottage". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="4" rx="32" ry="12.16" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-20.0,-18.0 0.0,-8.0 0.0,10.0 -20.0,0.0" fill="#f3ead8"/>
+  <polygon points="0.0,-8.0 20.0,-18.0 20.0,0.0 0.0,10.0" fill="#d3c6ad"/>
+  <polygon points="-20.0,-18.0 0.0,-28.0 20.0,-18.0 0.0,-8.0" fill="#f4ecdc"/>
+  <polygon points="-20.0,-18.0 0.0,-8.0 0.0,-46.0" fill="#c0503a"/>
+  <polygon points="0.0,-8.0 20.0,-18.0 0.0,-46.0" fill="#94382a"/>
+  <polygon points="-20.0,-18.0 0.0,-46.0 0.0,-28.0" fill="#c86552"/>
+  <polygon points="6.0,7.0 12.0,4.0 12.0,-7.0 6.0,-4.0" fill="#4a2f1f"/>
+</svg>

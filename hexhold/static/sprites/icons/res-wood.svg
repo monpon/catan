@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-38 -50.5 77.3 109.9">
+  <!-- Hexhold sprite "res-wood". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="6.25" cy="45" rx="30" ry="11.4" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-6.3,45.0 6.3,45.0 6.3,27.5 -6.3,27.5" fill="#8a5a3b"/>
+  <polygon points="-35.0,32.5 0.0,38.1 0.0,-25.0" fill="#4fae4f"/>
+  <polygon points="0.0,38.1 35.0,32.5 0.0,-25.0" fill="#2f8340"/>
+  <polygon points="-26.3,2.5 0.0,6.7 0.0,-47.5" fill="#4fae4f"/>
+  <polygon points="0.0,6.7 26.3,2.5 0.0,-47.5" fill="#2f8340"/>
+</svg>

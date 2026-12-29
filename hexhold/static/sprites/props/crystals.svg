@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-23 -49 46 59.6">
+  <!-- Hexhold sprite "crystals". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="20" ry="7.6" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-17.0,0.0 -11.0,2.4 -17.0,-30.0" fill="#c3b0ff"/>
+  <polygon points="-11.0,2.4 -5.0,0.0 -17.0,-30.0" fill="#7f63d9"/>
+  <polygon points="5.0,0.0 10.0,2.0 15.0,-26.0" fill="#c3b0ff"/>
+  <polygon points="10.0,2.0 15.0,0.0 15.0,-26.0" fill="#7f63d9"/>
+  <polygon points="-7.5,0.0 0.0,3.0 0.0,-46.0" fill="#c3b0ff"/>
+  <polygon points="0.0,3.0 7.5,0.0 0.0,-46.0" fill="#7f63d9"/>
+</svg>

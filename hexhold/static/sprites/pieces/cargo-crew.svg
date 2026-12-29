@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -12 16 16">
+  <!-- Hexhold sprite "cargo-crew". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <circle cx="0" cy="-4" r="5" fill="#d63a2f" stroke="#fff" stroke-width="2.5"/>
+</svg>

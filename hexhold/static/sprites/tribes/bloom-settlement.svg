@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26 -28.2 52 46.9">
+  <!-- Hexhold sprite "bloom-settlement". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="7" rx="23" ry="8.74" fill="rgba(0,0,0,.16)"/>
+  <polygon points="5.6,-9.4 0.0,-7.8 0.0,3.3 5.6,1.6" fill="#bfb5a5"/>
+  <polygon points="0.0,-7.8 -5.6,-9.4 -5.6,1.6 0.0,3.3" fill="#fff1dd"/>
+  <polygon points="5.6,-9.4 0.0,-7.8 -5.6,-9.4 -5.6,-12.6 -0.0,-14.3 5.6,-12.6" fill="#fff3e1"/>
+  <polygon points="-1.9,1.6 0.7,2.5 0.7,-5.5 -1.9,-6.1" fill="#7a4a2e"/>
+  <polygon points="15.4,-12.0 6.4,-7.4 7.3,-0.9 17.6,-6.1" fill="#941a2a"/>
+  <polygon points="6.4,-7.4 -6.4,-7.4 -7.3,-0.9 7.3,-0.9" fill="#c22237"/>
+  <polygon points="-6.4,-7.4 -15.4,-12.0 -17.6,-6.1 -7.3,-0.9" fill="#d92f45"/>
+  <polygon points="10.2,-18.0 4.2,-15.0 6.4,-7.4 15.4,-12.0" fill="#952332"/>
+  <polygon points="4.2,-15.0 -4.2,-15.0 -6.4,-7.4 6.4,-7.4" fill="#c32e42"/>
+  <polygon points="-4.2,-15.0 -10.2,-18.0 -15.4,-12.0 -6.4,-7.4" fill="#db3b50"/>
+  <polygon points="10.2,-18.0 4.2,-15.0 -4.2,-15.0 -10.2,-18.0 -10.2,-22.2 -4.2,-25.2 4.2,-25.2 10.2,-22.2" fill="#dd495c"/>
+  <ellipse cx="-8.55" cy="-17.5" rx="2.47" ry="1.73" fill="#fff8ec"/>
+  <ellipse cx="6.65" cy="-19.06" rx="2.09" ry="1.46" fill="#fff8ec"/>
+  <ellipse cx="0" cy="-22.05" rx="1.9" ry="1.33" fill="#fff8ec"/>
+  <ellipse cx="-1.9" cy="-14.9" rx="1.71" ry="1.2" fill="#fff8ec"/>
+</svg>

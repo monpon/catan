@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10.5 -45 21 48">
+  <!-- Hexhold sprite "reeds". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <polygon points="-7.5,0.0 -4.5,0.0 -6.0,-30.0" fill="#5ea33c"/>
+  <polygon points="-1.5,0.0 1.5,0.0 0.0,-38.0" fill="#7cc24f"/>
+  <polygon points="4.5,0.0 7.5,0.0 6.0,-26.0" fill="#4f8f33"/>
+  <ellipse cx="0" cy="-36" rx="2.5" ry="6" fill="#8a5a3b"/>
+</svg>

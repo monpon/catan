@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26 -32 52 50.7">
+  <!-- Hexhold sprite "lumen-settlement". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="7" rx="23" ry="8.74" fill="rgba(0,0,0,.16)"/>
+  <ellipse cx="0" cy="4" rx="18" ry="7" fill="#dcc8ff" opacity="0.55"/>
+  <polygon points="-9.3,-1.2 -2.6,-0.2 -10.0,-19.0" fill="#9962ed"/>
+  <polygon points="-11.4,2.2 -9.3,-1.2 -10.0,-19.0" fill="#9962ed"/>
+  <polygon points="-2.6,-0.2 -4.7,3.2 -10.0,-19.0" fill="#552f90"/>
+  <polygon points="-4.7,3.2 -11.4,2.2 -10.0,-19.0" fill="#8b4dea"/>
+  <polygon points="2.2,-3.7 10.3,-2.4 6.0,-29.0" fill="#9962ed"/>
+  <polygon points="-0.3,0.4 2.2,-3.7 6.0,-29.0" fill="#9962ed"/>
+  <polygon points="10.3,-2.4 7.8,1.7 6.0,-29.0" fill="#552f90"/>
+  <polygon points="7.8,1.7 -0.3,0.4 6.0,-29.0" fill="#8b4dea"/>
+  <polygon points="-2.1,5.0 4.0,6.0 0.0,-8.0" fill="#9962ed"/>
+  <polygon points="-4.0,8.0 -2.1,5.0 0.0,-8.0" fill="#9962ed"/>
+  <polygon points="4.0,6.0 2.1,9.0 0.0,-8.0" fill="#552f90"/>
+  <polygon points="2.1,9.0 -4.0,8.0 0.0,-8.0" fill="#8b4dea"/>
+</svg>

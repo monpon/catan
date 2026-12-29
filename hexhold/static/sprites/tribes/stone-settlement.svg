@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26 -29.6 52 48.3">
+  <!-- Hexhold sprite "stone-settlement". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="7" rx="23" ry="8.74" fill="rgba(0,0,0,.16)"/>
+  <polygon points="7.4,-10.9 0.0,-8.8 0.0,8.3 7.4,6.1" fill="#3d4b6b"/>
+  <polygon points="0.0,-8.8 -7.4,-10.9 -7.4,6.1 0.0,8.3" fill="#546791"/>
+  <polygon points="7.4,-10.9 0.0,-8.8 -7.4,-10.9 -7.4,-15.1 -0.0,-17.3 7.4,-15.1" fill="#697a9f"/>
+  <polygon points="-0.0,-18.1 8.8,-15.5 0.0,-22.4" fill="#54617d"/>
+  <polygon points="-8.8,-15.5 -0.0,-18.1 0.0,-22.4" fill="#54617d"/>
+  <polygon points="8.8,-15.5 8.8,-10.5 0.0,-22.4" fill="#54617d"/>
+  <polygon points="-8.8,-10.4 -8.8,-15.5 0.0,-22.4" fill="#4b5875"/>
+  <polygon points="8.8,-10.5 0.0,-7.9 0.0,-22.4" fill="#2e3850"/>
+  <polygon points="0.0,-7.9 -8.8,-10.4 0.0,-22.4" fill="#414f6e"/>
+  <polygon points="-5.9,-15.6 -15.3,-26.6 -12.8,-20.6 -3.4,-17.7" fill="#e6dfcf"/>
+  <polygon points="5.9,-15.6 15.3,-26.6 12.8,-20.6 3.4,-17.7" fill="#c4beb0"/>
+  <rect x="-2.97" y="-5.35" width="2.55" height="3.83" fill="#2e3550"/>
+</svg>

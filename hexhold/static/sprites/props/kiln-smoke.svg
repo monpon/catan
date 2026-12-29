@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-29 -90 58 106.9">
+  <!-- Hexhold sprite "kiln-smoke". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="4" rx="26" ry="9.88" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-20.0,-20.0 0.0,-10.0 0.0,10.0 -20.0,0.0" fill="#b9b0a3"/>
+  <polygon points="0.0,-10.0 20.0,-20.0 20.0,0.0 0.0,10.0" fill="#978e82"/>
+  <polygon points="-20.0,-20.0 0.0,-30.0 20.0,-20.0 0.0,-10.0" fill="#d9d2c7"/>
+  <polygon points="3.0,-40.0 8.0,-37.5 8.0,-21.5 3.0,-24.0" fill="#7a7268"/>
+  <polygon points="8.0,-37.5 13.0,-40.0 13.0,-24.0 8.0,-21.5" fill="#625b53"/>
+  <polygon points="3.0,-40.0 8.0,-42.5 13.0,-40.0 8.0,-37.5" fill="#978e82"/>
+  <ellipse cx="-6" cy="-5" rx="5" ry="6" fill="#5b2a1a"/>
+  <circle cx="8" cy="-50" r="7" fill="#eef0f2" opacity="0.75"><animate attributeName="opacity" values="0;0.75;0" keyTimes="0;0.3;1" dur="3s" begin="0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 4;0 -10" dur="3s" begin="0s" repeatCount="indefinite"/></circle>
+  <circle cx="12" cy="-62" r="9" fill="#eef0f2" opacity="0.75"><animate attributeName="opacity" values="0;0.75;0" keyTimes="0;0.3;1" dur="3s" begin="-1s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 4;0 -10" dur="3s" begin="-1s" repeatCount="indefinite"/></circle>
+  <circle cx="7" cy="-76" r="11" fill="#eef0f2" opacity="0.75"><animate attributeName="opacity" values="0;0.75;0" keyTimes="0;0.3;1" dur="3s" begin="-2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 4;0 -10" dur="3s" begin="-2s" repeatCount="indefinite"/></circle>
+</svg>

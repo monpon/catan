@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36.5 -32 73 51">
+  <!-- Hexhold sprite "fence". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <polygon points="-33.5,-16.0 -30.5,-16.0 -30.5,-29.0 -33.5,-29.0" fill="#8f5f36"/>
+  <polygon points="-12.1,-5.3 -9.1,-5.3 -9.1,-18.3 -12.1,-18.3" fill="#8f5f36"/>
+  <polygon points="9.1,5.3 12.1,5.3 12.1,-7.7 9.1,-7.7" fill="#8f5f36"/>
+  <polygon points="30.5,16.0 33.5,16.0 33.5,3.0 30.5,3.0" fill="#8f5f36"/>
+  <line x1="-32" y1="-21" x2="32" y2="11" stroke="#b98352" stroke-width="2.2"/>
+  <line x1="-32" y1="-26" x2="32" y2="6" stroke="#b98352" stroke-width="2.2"/>
+</svg>

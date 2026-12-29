@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-43 -17 84 23">
+  <!-- Hexhold sprite "dune". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <polygon points="-40.0,0.0 -10.0,-14.0 5.0,3.0" fill="#f5e1aa"/>
+  <polygon points="5.0,3.0 -10.0,-14.0 38.0,0.0" fill="#dcc184"/>
+</svg>

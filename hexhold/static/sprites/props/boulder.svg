@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-19 -19 38 28.1">
+  <!-- Hexhold sprite "boulder". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="16" ry="6.08" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-15.0,0.0 -10.0,-12.0 2.0,-16.0 3.0,3.0" fill="#c3cbd3"/>
+  <polygon points="3.0,3.0 2.0,-16.0 12.0,-8.0 15.0,0.0" fill="#8a96a3"/>
+</svg>

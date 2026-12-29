@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-35 -59 70 81.2">
+  <!-- Hexhold sprite "lumen-city". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="7" rx="32" ry="12.16" fill="rgba(0,0,0,.16)"/>
+  <ellipse cx="0" cy="4" rx="26" ry="10" fill="#dcc8ff" opacity="0.55"/>
+  <polygon points="-14.3,-3.2 -7.6,-2.2 -16.0,-21.0" fill="#9962ed"/>
+  <polygon points="-16.4,0.2 -14.3,-3.2 -16.0,-21.0" fill="#9962ed"/>
+  <polygon points="-7.6,-2.2 -9.7,1.2 -16.0,-21.0" fill="#552f90"/>
+  <polygon points="-9.7,1.2 -16.4,0.2 -16.0,-21.0" fill="#8b4dea"/>
+  <polygon points="-1.2,-8.0 11.0,-6.1 3.0,-56.0" fill="#9962ed"/>
+  <polygon points="-5.0,-1.9 -1.2,-8.0 3.0,-56.0" fill="#9962ed"/>
+  <polygon points="11.0,-6.1 7.2,-0.0 3.0,-56.0" fill="#552f90"/>
+  <polygon points="7.2,-0.0 -5.0,-1.9 3.0,-56.0" fill="#8b4dea"/>
+  <polygon points="12.4,-0.4 19.9,0.7 19.0,-24.0" fill="#9962ed"/>
+  <polygon points="10.1,3.3 12.4,-0.4 19.0,-24.0" fill="#9962ed"/>
+  <polygon points="19.9,0.7 17.6,4.4 19.0,-24.0" fill="#552f90"/>
+  <polygon points="17.6,4.4 10.1,3.3 19.0,-24.0" fill="#8b4dea"/>
+  <polygon points="-8.3,5.8 -1.6,6.8 -8.0,-9.0" fill="#9962ed"/>
+  <polygon points="-10.4,9.2 -8.3,5.8 -8.0,-9.0" fill="#9962ed"/>
+  <polygon points="-1.6,6.8 -3.7,10.2 -8.0,-9.0" fill="#552f90"/>
+  <polygon points="-3.7,10.2 -10.4,9.2 -8.0,-9.0" fill="#8b4dea"/>
+  <polygon points="4.9,8.0 11.0,9.0 9.0,-4.0" fill="#9962ed"/>
+  <polygon points="3.0,11.0 4.9,8.0 9.0,-4.0" fill="#9962ed"/>
+  <polygon points="11.0,9.0 9.1,12.0 9.0,-4.0" fill="#552f90"/>
+  <polygon points="9.1,12.0 3.0,11.0 9.0,-4.0" fill="#8b4dea"/>
+</svg>

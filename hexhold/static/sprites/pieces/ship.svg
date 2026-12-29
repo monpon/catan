@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-53 -101 106 122">
+  <!-- Hexhold sprite "ship". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. sail = the player's main colour, stripe = the player's accent colour. -->
+  <ellipse cx="0" cy="6" rx="50" ry="12" fill="rgba(10,60,90,.25)"/>
+  <polygon points="-48.0,-16.0 50.0,-16.0 34.0,4.0 -36.0,4.0" fill="#7b4a29"/>
+  <polygon points="-48.0,-16.0 50.0,-16.0 46.0,-24.0 -44.0,-24.0" fill="#a0673c"/>
+  <polygon points="-2.0,-24.0 3.0,-24.0 3.0,-98.0 -2.0,-98.0" fill="#5e3820"/>
+  <polygon points="6.0,-92.0 6.0,-30.0 42.0,-30.0" style="fill: var(--main, #888888);"/>
+  <polygon points="-4.0,-86.0 -4.0,-30.0 -36.0,-30.0" style="fill: color-mix(in srgb, var(--main, #888888), black 15%);"/>
+  <polygon points="6.0,-52.0 6.0,-42.0 30.0,-42.0 25.0,-52.0" style="fill: var(--accent, #cccccc);"/>
+  <polygon points="3.0,-98.0 24.0,-93.0 3.0,-88.0" style="fill: var(--accent, #cccccc);"/>
+</svg>

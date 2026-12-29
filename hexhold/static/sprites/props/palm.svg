@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 -75 66 85.6">
+  <!-- Hexhold sprite "palm". (0,0) is where it stands on the board; the game draws it at size 100 = one unit. -->
+  <ellipse cx="0" cy="0" rx="20" ry="7.6" fill="rgba(0,0,0,.16)"/>
+  <polygon points="-3.0,0.0 3.0,0.0 10.0,-50.0 5.0,-50.0" fill="#8a5a3b"/>
+  <polygon points="8.0,-52.0 -22.0,-42.0 -7.0,-50.0" fill="#4fae4f"/>
+  <polygon points="8.0,-52.0 38.0,-44.0 23.0,-52.0" fill="#2f8340"/>
+  <polygon points="8.0,-52.0 -7.0,-64.0 0.5,-72.0" fill="#5fbf55"/>
+  <polygon points="8.0,-52.0 28.0,-62.0 18.0,-70.0" fill="#3f9b4a"/>
+</svg>
