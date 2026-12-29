@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>Hexhold — Player</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="play">
+    <div class="card" id="joinbox" style="display:none">
+      <div class="title">JOIN HEXHOLD</div>
+      <input id="name" placeholder="Your name" maxlength="16" style="width:100%;margin-top:10px">
+      <div class="title" style="margin-top:14px">CHOOSE YOUR TRIBE</div>
+      <div id="tribepick"></div>
+      <div class="hint" id="tribeinfo" style="margin-top:6px"></div>
+      <div class="row" style="margin-top:12px"><button class="primary big" id="joinbtn">Join game</button></div>
+    </div>
+    <div id="game" style="display:none">
+      <div class="card"><div class="status" id="status"></div><div class="hint" id="hint"></div></div>
+      <svg id="board" style="margin-top:10px"></svg>
+      <div class="hand" id="hand" style="margin-top:10px"></div>
+      <div class="card" id="controls" style="margin-top:10px"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="/static/render.js"></script>
+  <script src="/static/tribes.js"></script>
+  <script src="/static/play.js"></script>
+</body>
+</html>

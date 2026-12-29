@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Hexhold — Board</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="host">
+    <svg id="board"></svg>
+    <div class="side">
+      <div class="card"><div class="title">HEXHOLD</div><div class="phase" id="phase"></div></div>
+      <div id="lobby"></div>
+      <div id="ingame">
+        <div class="dice" id="dice"></div>
+        <div class="card" id="players"></div>
+        <div class="card" style="margin-top:12px"><div class="title">LOG</div><div class="log" id="log"></div></div>
+        <div class="card hint" id="joinhint" style="margin-top:12px"></div>
+      </div>
+    </div>
+  </div>
+  <div class="overlay" id="overlay" style="display:none"></div>
+  <script src="/static/render.js"></script>
+  <script src="/static/tribes.js"></script>
+  <script src="/static/board.js"></script>
+</body>
+</html>
